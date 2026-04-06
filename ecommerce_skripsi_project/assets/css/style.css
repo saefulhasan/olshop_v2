@@ -1,0 +1,89 @@
+body{
+    background:#f6f7fb;
+    font-family:'Poppins', sans-serif;
+}
+
+/* SIDEBAR PREMIUM */
+.sidebar{
+    height:100vh;
+    background:linear-gradient(180deg,#ee4d2d,#ff7a4d);
+    color:white;
+    padding:30px 20px;
+    position:fixed;
+    width:240px;
+    box-shadow:2px 0 20px rgba(0,0,0,0.05);
+}
+
+.sidebar h4{
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:40px;
+}
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    text-decoration:none;
+    margin-bottom:12px;
+    padding:10px 12px;
+    border-radius:8px;
+    font-size:14px;
+    transition:0.2s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+/* CONTENT */
+.content{
+    margin-left:260px;
+    padding:40px;
+}
+
+/* TITLE */
+h2{
+    font-weight:600;
+}
+
+/* CARD PREMIUM */
+.card{
+    border:none;
+    border-radius:16px;
+    padding:20px;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* STAT */
+.stat{
+    font-size:32px;
+    font-weight:700;
+    color:#ee4d2d;
+}
+
+.title{
+    font-size:13px;
+    color:#888;
+    letter-spacing:0.5px;
+}
+
+/* ICON BULAT */
+.icon-box{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#fff3ef;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    color:#ee4d2d;
+}
